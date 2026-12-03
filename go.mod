@@ -1,11 +1,11 @@
 module github.com/caarlos0/log
 
-go 1.25.0
+go 1.26.0
 
 retract v0.3.0 // this version was buggy
 
 require (
-	charm.land/lipgloss/v2 v2.0.6
+	charm.land/lipgloss/v2 v2.1.1
 	github.com/charmbracelet/colorprofile v0.4.3
 )
 
